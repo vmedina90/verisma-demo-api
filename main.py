@@ -18,7 +18,7 @@ RECORDS = [
     # Patient 1 – single record
     {
         "first_name": "Sarah",
-        "last_name": "Mitchell",
+        "last_name": "Test",
         "date_of_birth": "03/15/1985",
         "invoice_id": "1005200-35100",
         "facility_name": "Memorial Regional Hospital",
@@ -32,7 +32,7 @@ RECORDS = [
     # Patient 2 – two records under different facilities
     {
         "first_name": "James",
-        "last_name": "Rodriguez",
+        "last_name": "Test",
         "date_of_birth": "10/22/1975",
         "invoice_id": "1006300-38200",
         "facility_name": "Sunrise Medical Center",
@@ -42,7 +42,7 @@ RECORDS = [
     },
     {
         "first_name": "James",
-        "last_name": "Rodriguez",
+        "last_name": "Test",
         "date_of_birth": "10/22/1975",
         "invoice_id": "1006300-40100",
         "facility_name": "Lakewood Community Hospital",
@@ -56,7 +56,7 @@ RECORDS = [
     # Patient 3 – three records, same facility, different request dates
     {
         "first_name": "Henry",
-        "last_name": "Pirtle",
+        "last_name": "Test",
         "date_of_birth": "07/04/1960",
         "invoice_id": "1007474-37503",
         "facility_name": "West Tennessee Healthcare - Hospitals",
@@ -69,7 +69,7 @@ RECORDS = [
     },
     {
         "first_name": "Henry",
-        "last_name": "Pirtle",
+        "last_name": "Test",
         "date_of_birth": "07/04/1960",
         "invoice_id": "1007474-41902",
         "facility_name": "West Tennessee Healthcare - Hospitals",
@@ -82,7 +82,7 @@ RECORDS = [
     },
     {
         "first_name": "Henry",
-        "last_name": "Pirtle",
+        "last_name": "Test",
         "date_of_birth": "07/04/1960",
         "invoice_id": "1007474-42434",
         "facility_name": "West Tennessee Healthcare - Hospitals",
