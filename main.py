@@ -17,11 +17,11 @@ app = FastAPI(
 RECORDS = [
     # Patient 1 – single record
     {
-        "first_name": "Sarah",
+        "first_name": "Sara",
         "last_name": "Test",
-        "date_of_birth": "03/15/1985",
+        "date_of_birth": "03/01/1985",
         "invoice_id": "1005200-35100",
-        "facility_name": "Memorial Regional Hospital",
+        "facility_name": "Verisma Healthcare",
         "request_date": "11/01/2025",
         "status": "In Process",
         "status_message": (
@@ -29,23 +29,23 @@ RECORDS = [
             "Please allow 5 to 7 business days for completion."
         ),
     },
-    # Patient 2 – two records under different facilities
+    # Patient 2 – two records under same facility
     {
-        "first_name": "James",
+        "first_name": "Pete",
         "last_name": "Test",
-        "date_of_birth": "10/22/1975",
+        "date_of_birth": "10/20/1937",
         "invoice_id": "1006300-38200",
-        "facility_name": "Sunrise Medical Center",
+        "facility_name": "Verisma Healthcare",
         "request_date": "08/15/2025",
         "status": "Completed",
         "status_message": "Your records have been sent to the requester.",
     },
     {
-        "first_name": "James",
+        "first_name": "Pete",
         "last_name": "Test",
-        "date_of_birth": "10/22/1975",
+        "date_of_birth": "10/20/1937",
         "invoice_id": "1006300-40100",
-        "facility_name": "Lakewood Community Hospital",
+        "facility_name": "Verisma Healthcare",
         "request_date": "10/20/2025",
         "status": "In Process",
         "status_message": (
@@ -55,11 +55,11 @@ RECORDS = [
     },
     # Patient 3 – three records, same facility, different request dates
     {
-        "first_name": "Henry",
+        "first_name": "Mike",
         "last_name": "Test",
         "date_of_birth": "07/04/1960",
         "invoice_id": "1007474-37503",
-        "facility_name": "West Tennessee Healthcare - Hospitals",
+        "facility_name": "Verisma Healthcare",
         "request_date": "09/08/2025",
         "status": "Archived",
         "status_message": (
@@ -68,11 +68,11 @@ RECORDS = [
         ),
     },
     {
-        "first_name": "Henry",
+        "first_name": "Mike",
         "last_name": "Test",
         "date_of_birth": "07/04/1960",
         "invoice_id": "1007474-41902",
-        "facility_name": "West Tennessee Healthcare - Hospitals",
+        "facility_name": "Verisma Healthcare",
         "request_date": "12/15/2025",
         "status": "Canceled",
         "status_message": (
@@ -81,11 +81,11 @@ RECORDS = [
         ),
     },
     {
-        "first_name": "Henry",
+        "first_name": "Mike",
         "last_name": "Test",
         "date_of_birth": "07/04/1960",
         "invoice_id": "1007474-42434",
-        "facility_name": "West Tennessee Healthcare - Hospitals",
+        "facility_name": "Verisma Healthcare",
         "request_date": "01/03/2026",
         "status": "Archived",
         "status_message": (
